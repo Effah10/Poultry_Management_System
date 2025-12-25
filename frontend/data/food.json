@@ -1,0 +1,49 @@
+[
+  {
+    "id": "food-1",
+    "name": "Broiler Starter Feed",
+    "type": "Starter",
+    "quantity": 500,
+    "unit": "kg",
+    "supplier": "AgriFeed Solutions",
+    "expiryDate": "2024-12-31",
+    "batchNumber": "BS-2024-001",
+    "notes": "High protein starter feed for broiler chicks",
+    "createdAt": "2025-09-29T00:03:09.019Z"
+  },
+  {
+    "id": "food-2",
+    "name": "Layer Feed Premium",
+    "type": "Layer",
+    "quantity": 8,
+    "unit": "bags",
+    "supplier": "Poultry Nutrition Co",
+    "expiryDate": "2024-08-15",
+    "batchNumber": "LF-2024-002",
+    "notes": "Low stock - reorder needed",
+    "createdAt": "2025-09-29T00:03:09.019Z"
+  },
+  {
+    "id": "food-3",
+    "name": "Grower Feed Complete",
+    "type": "Grower",
+    "quantity": 2,
+    "unit": "tons",
+    "supplier": "FeedMaster Ltd",
+    "expiryDate": "2025-06-20",
+    "batchNumber": "GF-2024-003",
+    "createdAt": "2025-09-29T00:03:09.019Z"
+  },
+  {
+    "id": "food-4",
+    "name": "Finisher Feed High Energy",
+    "type": "Finisher",
+    "quantity": 300,
+    "unit": "kg",
+    "supplier": "AgriFeed Solutions",
+    "expiryDate": "2024-10-30",
+    "batchNumber": "FF-2024-004",
+    "notes": "For final growth stage",
+    "createdAt": "2025-09-29T00:03:09.019Z"
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "expense-1",
+    "date": "2025-09-25",
+    "category": "Feed",
+    "amount": 500,
+    "paymentMethod": "Bank Transfer",
+    "supplierPayee": "AgriFeed Supplies Ltd",
+    "notes": "Layer feed for 1000 birds",
+    "createdAt": "2025-09-29T01:53:39.459Z"
+  },
+  {
+    "id": "expense-2",
+    "date": "2025-09-25",
+    "category": "Vaccines",
+    "amount": 150,
+    "paymentMethod": "Cash",
+    "supplierPayee": "Vet Clinic Accra",
+    "notes": "Newcastle disease vaccine",
+    "createdAt": "2025-09-29T01:53:39.459Z"
+  },
+  {
+    "id": "expense-3",
+    "date": "2025-09-24",
+    "category": "Salaries",
+    "amount": 2000,
+    "paymentMethod": "Bank Transfer",
+    "supplierPayee": "Farm Workers",
+    "notes": "Monthly salaries for 4 workers",
+    "createdAt": "2025-09-29T01:53:39.459Z"
+  },
+  {
+    "id": "expense-4",
+    "date": "2025-09-24",
+    "category": "Utilities",
+    "amount": 300,
+    "paymentMethod": "Mobile Money",
+    "supplierPayee": "ECG (Electricity)",
+    "notes": "Monthly electricity bill",
+    "createdAt": "2025-09-29T01:53:39.459Z"
+  },
+  {
+    "id": "expense-5",
+    "date": "2025-09-23",
+    "category": "Maintenance",
+    "amount": 400,
+    "paymentMethod": "Cash",
+    "supplierPayee": "Maintenance Services",
+    "notes": "Shed roof repair and equipment maintenance",
+    "createdAt": "2025-09-29T01:53:39.459Z"
+  },
+  {
+    "id": "expense-6",
+    "date": "2025-09-22",
+    "category": "Feed",
+    "amount": 350,
+    "paymentMethod": "Cheque",
+    "supplierPayee": "Poultry Feed Co",
+    "notes": "Starter feed for new chicks",
+    "createdAt": "2025-09-29T01:53:39.459Z"
+  },
+  {
+    "id": "expense-7",
+    "date": "2025-09-21",
+    "category": "Other",
+    "amount": 100,
+    "paymentMethod": "Cash",
+    "supplierPayee": "Office Supplies",
+    "notes": "Stationery and office materials",
+    "createdAt": "2025-09-29T01:53:39.459Z"
+  }
+]

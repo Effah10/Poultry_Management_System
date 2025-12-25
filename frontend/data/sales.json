@@ -1,0 +1,77 @@
+[
+  {
+    "id": "sale-1",
+    "date": "2024-01-15",
+    "productType": "Eggs",
+    "quantity": 100,
+    "unitPrice": 0.5,
+    "totalAmount": 50,
+    "customerName": "John Smith",
+    "paymentStatus": "Paid",
+    "notes": "Fresh eggs from Shed A",
+    "eggProductionId": "egg-1",
+    "createdAt": "2025-09-29T01:34:49.958Z"
+  },
+  {
+    "id": "sale-2",
+    "date": "2024-01-15",
+    "productType": "Livestock",
+    "quantity": 10,
+    "unitPrice": 25,
+    "totalAmount": 250,
+    "customerName": "Mary Johnson",
+    "paymentStatus": "Pending",
+    "notes": "Broiler chickens for meat production",
+    "createdAt": "2025-09-29T01:34:49.958Z"
+  },
+  {
+    "id": "sale-3",
+    "date": "2024-01-14",
+    "productType": "Feed",
+    "quantity": 50,
+    "unitPrice": 1.2,
+    "totalAmount": 60,
+    "customerName": "David Wilson",
+    "paymentStatus": "Paid",
+    "notes": "Layer feed for small farm",
+    "createdAt": "2025-09-29T01:34:49.958Z"
+  },
+  {
+    "id": "sale-4",
+    "date": "2024-01-14",
+    "productType": "Eggs",
+    "quantity": 200,
+    "unitPrice": 0.45,
+    "totalAmount": 90,
+    "customerName": "Sarah Brown",
+    "paymentStatus": "Paid",
+    "notes": "Bulk egg order for restaurant",
+    "eggProductionId": "egg-2",
+    "createdAt": "2025-09-29T01:34:49.958Z"
+  },
+  {
+    "id": "sale-5",
+    "date": "2024-01-13",
+    "productType": "Other",
+    "quantity": 5,
+    "unitPrice": 15,
+    "totalAmount": 75,
+    "customerName": "Mike Davis",
+    "paymentStatus": "Pending",
+    "notes": "Poultry equipment and supplies",
+    "createdAt": "2025-09-29T01:34:49.958Z"
+  },
+  {
+    "id": "sale-1759114816540",
+    "date": "2025-09-29",
+    "productType": "Eggs",
+    "quantity": 20,
+    "unitPrice": 2,
+    "customerName": "Cashmo",
+    "paymentStatus": "Paid",
+    "notes": "",
+    "eggProductionId": "egg-3",
+    "totalAmount": 40,
+    "createdAt": "2025-09-29T03:00:16.540Z"
+  }
+]

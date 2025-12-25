@@ -1,0 +1,42 @@
+[
+  {
+    "id": "shed-1",
+    "name": "Shed A",
+    "capacity": 100,
+    "location": "North Block",
+    "description": "Primary layer shed with automated feeding system",
+    "assignedLivestockCount": 85,
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "id": "shed-3",
+    "name": "Shed C",
+    "capacity": 80,
+    "location": "East Block",
+    "description": "Quarantine and treatment shed",
+    "assignedLivestockCount": 25,
+    "createdAt": "2024-02-01T09:45:00Z",
+    "updatedAt": "2024-02-01T09:45:00Z"
+  },
+  {
+    "id": "shed-4",
+    "name": "Shed D",
+    "capacity": 200,
+    "location": "West Block",
+    "description": "Large capacity broiler production shed",
+    "assignedLivestockCount": 180,
+    "createdAt": "2024-02-10T16:20:00Z",
+    "updatedAt": "2024-02-10T16:20:00Z"
+  },
+  {
+    "id": "shed-5",
+    "name": "Shed E",
+    "capacity": 60,
+    "location": "Central Block",
+    "description": "Breeding and incubation shed",
+    "assignedLivestockCount": 45,
+    "createdAt": "2024-02-15T11:30:00Z",
+    "updatedAt": "2024-02-15T11:30:00Z"
+  }
+]

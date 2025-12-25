@@ -1,0 +1,103 @@
+[
+  {
+    "id": "payment-1",
+    "paymentId": "PAY-001",
+    "date": "2024-01-15",
+    "source": "Sales",
+    "customerPayerName": "John Smith",
+    "amount": 50,
+    "paymentMethod": "Cash",
+    "status": "Paid",
+    "notes": "Egg sales payment",
+    "saleId": "sale-1",
+    "createdAt": "2025-09-29T02:19:21.306Z"
+  },
+  {
+    "id": "payment-2",
+    "paymentId": "PAY-002",
+    "date": "2024-01-15",
+    "source": "Sales",
+    "customerPayerName": "Mary Johnson",
+    "amount": 250,
+    "paymentMethod": "Bank Transfer",
+    "status": "Paid",
+    "notes": "Livestock sales payment",
+    "saleId": "sale-2",
+    "createdAt": "2025-09-29T02:19:21.306Z"
+  },
+  {
+    "id": "payment-3",
+    "paymentId": "PAY-003",
+    "date": "2024-01-14",
+    "source": "Services",
+    "customerPayerName": "David Wilson",
+    "amount": 100,
+    "paymentMethod": "Mobile Money",
+    "status": "Pending",
+    "notes": "Consultation services",
+    "createdAt": "2025-09-29T02:19:21.306Z"
+  },
+  {
+    "id": "payment-4",
+    "paymentId": "PAY-004",
+    "date": "2024-01-14",
+    "source": "Sales",
+    "customerPayerName": "Sarah Brown",
+    "amount": 90,
+    "paymentMethod": "Cash",
+    "status": "Paid",
+    "notes": "Bulk egg order payment",
+    "saleId": "sale-4",
+    "createdAt": "2025-09-29T02:19:21.306Z"
+  },
+  {
+    "id": "payment-5",
+    "paymentId": "PAY-005",
+    "date": "2024-01-13",
+    "source": "Other",
+    "customerPayerName": "Mike Davis",
+    "amount": 75,
+    "paymentMethod": "Cheque",
+    "status": "Failed",
+    "notes": "Equipment rental payment - cheque bounced",
+    "createdAt": "2025-09-29T02:19:21.306Z"
+  },
+  {
+    "id": "payment-6",
+    "paymentId": "PAY-006",
+    "date": "2024-01-12",
+    "source": "Services",
+    "customerPayerName": "Farm Consulting Ltd",
+    "amount": 200,
+    "paymentMethod": "Bank Transfer",
+    "status": "Paid",
+    "notes": "Monthly consulting fee",
+    "createdAt": "2025-09-29T02:19:21.306Z"
+  },
+  {
+    "id": "payment-1759112665844-9k2swxutq",
+    "paymentId": "PAY-sale-3",
+    "date": "2024-01-14",
+    "source": "Sales",
+    "customerPayerName": "David Wilson",
+    "amount": 60,
+    "paymentMethod": "Cash",
+    "status": "Paid",
+    "notes": "Payment for sale: Feed - 50 units",
+    "saleId": "sale-3",
+    "createdAt": "2025-09-29T02:24:25.844Z"
+  },
+  {
+    "id": "payment-1759112665844-p5xh2b7ug",
+    "paymentId": "PAY-sale-5",
+    "date": "2024-01-13",
+    "source": "Sales",
+    "customerPayerName": "Mike Davis",
+    "amount": 75,
+    "paymentMethod": "Cash",
+    "status": "Pending",
+    "notes": "Payment for sale: Other - 5 units",
+    "saleId": "sale-5",
+    "createdAt": "2025-09-29T02:24:25.844Z"
+  }
+]

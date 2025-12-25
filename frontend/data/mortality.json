@@ -1,0 +1,62 @@
+[
+  {
+    "id": "mortality-1",
+    "animalId": "CH-001",
+    "shedId": "shed-1",
+    "shedName": "Shed A",
+    "dateOfDeath": "2024-01-15",
+    "causeOfDeath": "Disease",
+    "notes": "Newcastle disease outbreak",
+    "createdAt": "2025-09-29T02:06:24.818Z"
+  },
+  {
+    "id": "mortality-2",
+    "animalId": "CH-002",
+    "shedId": "shed-1",
+    "shedName": "Shed A",
+    "dateOfDeath": "2024-01-14",
+    "causeOfDeath": "Accident",
+    "notes": "Equipment accident during feeding",
+    "createdAt": "2025-09-29T02:06:24.818Z"
+  },
+  {
+    "id": "mortality-3",
+    "animalId": "CH-003",
+    "shedId": "shed-2",
+    "shedName": "Shed B",
+    "dateOfDeath": "2024-01-13",
+    "causeOfDeath": "Natural",
+    "notes": "Old age - natural death",
+    "createdAt": "2025-09-29T02:06:24.818Z"
+  },
+  {
+    "id": "mortality-4",
+    "animalId": "CH-004",
+    "shedId": "shed-2",
+    "shedName": "Shed B",
+    "dateOfDeath": "2024-01-12",
+    "causeOfDeath": "Heat Stress",
+    "notes": "Extreme heat during power outage",
+    "createdAt": "2025-09-29T02:06:24.818Z"
+  },
+  {
+    "id": "mortality-5",
+    "animalId": "CH-005",
+    "shedId": "shed-3",
+    "shedName": "Shed C",
+    "dateOfDeath": "2024-01-11",
+    "causeOfDeath": "Predator",
+    "notes": "Snake attack during night",
+    "createdAt": "2025-09-29T02:06:24.818Z"
+  },
+  {
+    "id": "mortality-6",
+    "animalId": "CH-006",
+    "shedId": "shed-1",
+    "shedName": "Shed A",
+    "dateOfDeath": "2024-01-10",
+    "causeOfDeath": "Disease",
+    "notes": "Respiratory infection",
+    "createdAt": "2025-09-29T02:06:24.818Z"
+  }
+]

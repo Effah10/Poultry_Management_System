@@ -1,0 +1,29 @@
+[
+  {
+    "id": "transfer-1",
+    "animalId": "CHK-002",
+    "batchId": "BATCH-002",
+    "fromShedId": "shed-1",
+    "fromShedName": "Broiler House 1",
+    "toShedId": "shed-5",
+    "toShedName": "Layer House 1",
+    "transferDate": "2025-09-25",
+    "reason": "Growth stage",
+    "notes": "Moved to layer house for egg production",
+    "createdAt": "2025-09-28T22:01:45.350Z",
+    "updatedAt": "2025-09-28T22:15:18.094Z"
+  },
+  {
+    "id": "transfer-2",
+    "animalId": "CHK-004",
+    "batchId": "BATCH-001",
+    "fromShedId": "shed-1",
+    "fromShedName": "Broiler House 1",
+    "toShedId": "shed-3",
+    "toShedName": "Chick Brooding Unit",
+    "transferDate": "2025-09-27T22:01:45.350Z",
+    "reason": "Health treatment",
+    "notes": "Moved for specialized care",
+    "createdAt": "2025-09-28T22:01:45.350Z"
+  }
+]

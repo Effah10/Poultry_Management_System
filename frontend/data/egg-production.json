@@ -1,0 +1,46 @@
+[
+  {
+    "id": "egg-1",
+    "date": "2024-01-15",
+    "shedId": "shed-1",
+    "shedName": "Shed A",
+    "eggsCollected": 85,
+    "crackedRejected": 3,
+    "collectedBy": "John Doe",
+    "notes": "Morning collection - good quality",
+    "createdAt": "2025-09-29T01:19:33.975Z"
+  },
+  {
+    "id": "egg-2",
+    "date": "2024-01-15",
+    "shedId": "shed-2",
+    "shedName": "Shed B",
+    "eggsCollected": 120,
+    "crackedRejected": 5,
+    "collectedBy": "Jane Smith",
+    "notes": "Evening collection",
+    "createdAt": "2025-09-29T01:19:33.975Z"
+  },
+  {
+    "id": "egg-3",
+    "date": "2024-01-14",
+    "shedId": "shed-1",
+    "shedName": "Shed A",
+    "eggsCollected": 78,
+    "crackedRejected": 2,
+    "collectedBy": "John Doe",
+    "notes": "Regular collection",
+    "createdAt": "2025-09-29T01:19:33.975Z"
+  },
+  {
+    "id": "egg-4",
+    "date": "2024-01-14",
+    "shedId": "shed-3",
+    "shedName": "Shed C",
+    "eggsCollected": 45,
+    "crackedRejected": 1,
+    "collectedBy": "Mike Johnson",
+    "notes": "Quarantine shed - lower production",
+    "createdAt": "2025-09-29T01:19:33.975Z"
+  }
+]

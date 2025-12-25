@@ -1,0 +1,144 @@
+Poultry Farm Management System – Requirements
+1. Functional Requirements (What the system should do)
+Authentication & User Management
+
+The system shall support three roles: Super Admin, Admin, and User.
+
+The system shall allow secure login and logout for all users.
+
+The Super Admin shall be able to create and manage Admins and Users.
+
+Admins shall be able to manage farm operations (livestock, purchases, expenses, etc.).
+
+Users shall have restricted access (e.g., viewing reports, adding livestock data, etc.).
+
+Dashboard
+
+The system shall display a responsive dashboard with:
+
+Summary cards (Total Livestock, Total Expenses, Total Sales, Today’s Livestock, etc.).
+
+Charts for income vs expenses and livestock stock.
+
+Quick view of suppliers, clients, and staff.
+
+Livestock Management
+
+The system shall allow adding, updating, and deleting livestock records.
+
+The system shall track livestock details (type, breed, age, health status, shed).
+
+The system shall track livestock events (birth, death, transfer).
+
+Shed Management
+
+The system shall allow creating and managing sheds (location, capacity, condition).
+
+The system shall assign livestock to sheds.
+
+Purchases & Expenses
+
+The system shall allow recording purchases (suppliers, cost, quantity, date).
+
+The system shall allow recording general farm expenses.
+
+The system shall categorize expenses for reporting.
+
+Vaccine & Food History
+
+The system shall allow logging vaccines (type, date, livestock affected, cost).
+
+The system shall allow tracking feed history (type, quantity, date, cost).
+
+Production & Sales
+
+The system shall allow tracking egg/meat/milk production (type, quantity, date).
+
+The system shall allow recording sales (buyers, products, amount, date).
+
+The system shall calculate total and daily sales automatically.
+
+Payments & Clients
+
+The system shall track payments from clients and to suppliers.
+
+The system shall allow managing suppliers and clients.
+
+Notifications & Alerts
+
+The system shall send in-app notifications for critical updates (e.g., low stock, vaccine due, payment reminder).
+
+The system shall support optional SMS/email notifications (can be toggled in settings).
+
+Reports & Analytics
+
+The system shall generate reports for:
+
+Stock Report
+
+Mortality Report
+
+Egg Production Report
+
+Sales Report
+
+The system shall allow filtering/sorting reports by date, category, or user.
+
+The system shall export reports to PDF/Excel.
+
+2. Non-Functional Requirements (How the system should work)
+Performance
+
+The dashboard shall load within 3 seconds on a stable connection.
+
+The system shall handle at least 100 concurrent users without crashing.
+
+Security
+
+Passwords shall be stored using bcrypt hashing.
+
+Only authorized roles shall access sensitive features.
+
+JWT-based authentication shall be used for sessions.
+
+API endpoints shall be protected with role-based access control.
+
+Usability
+
+The UI shall be mobile-friendly and responsive.
+
+The system shall use consistent layouts and colors.
+
+Navigation shall be simple and intuitive.
+
+Reliability
+
+The system shall maintain data integrity during CRUD operations.
+
+The system shall have proper error handling and fallback messages.
+
+Maintainability
+
+The codebase shall be modular with reusable components.
+
+The system shall follow MVC or clean architecture principles.
+
+Comments and documentation shall be provided for complex modules.
+
+Scalability
+
+The system shall be designed to scale horizontally (adding more servers).
+
+The database shall be optimized for large datasets (e.g., millions of livestock records).
+
+Compatibility
+
+The system shall run on modern browsers (Chrome, Firefox, Edge, Safari).
+
+The system shall be deployable on cloud platforms (Vercel, AWS, or Docker).
+
+Availability
+
+The system shall have 99.5% uptime once deployed.
+
+The system shall support regular data backups.

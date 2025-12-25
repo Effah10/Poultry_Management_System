@@ -1,0 +1,145 @@
+[
+  {
+    "id": "death-1",
+    "animalId": "CHK-001",
+    "batchId": "BATCH-001",
+    "shedId": "shed-1",
+    "shedName": "Broiler House 1",
+    "deathDate": "2025-09-27T10:54:53.338Z",
+    "cause": "Disease",
+    "notes": "Respiratory infection",
+    "createdAt": "2025-09-29T10:54:53.339Z"
+  },
+  {
+    "id": "death-2",
+    "animalId": "CHK-003",
+    "batchId": "BATCH-001",
+    "shedId": "shed-1",
+    "shedName": "Broiler House 1",
+    "deathDate": "2025-09-28T10:54:53.339Z",
+    "cause": "Accident",
+    "notes": "Equipment injury",
+    "createdAt": "2025-09-29T10:54:53.339Z"
+  },
+  {
+    "id": "death-2023-1",
+    "animalId": "CHK-101",
+    "batchId": "BATCH-2023-1",
+    "shedId": "shed-1",
+    "shedName": "Broiler House 1",
+    "deathDate": "2023-03-15T10:30:00.000Z",
+    "cause": "Disease",
+    "notes": "Newcastle disease outbreak",
+    "createdAt": "2023-03-15T10:30:00.000Z"
+  },
+  {
+    "id": "death-2023-2",
+    "animalId": "CHK-102",
+    "batchId": "BATCH-2023-1",
+    "shedId": "shed-2",
+    "shedName": "Layer House 1",
+    "deathDate": "2023-04-22T14:15:00.000Z",
+    "cause": "Predator",
+    "notes": "Snake attack",
+    "createdAt": "2023-04-22T14:15:00.000Z"
+  },
+  {
+    "id": "death-2023-3",
+    "animalId": "CHK-103",
+    "batchId": "BATCH-2023-2",
+    "shedId": "shed-1",
+    "shedName": "Broiler House 1",
+    "deathDate": "2023-06-10T09:45:00.000Z",
+    "cause": "Accident",
+    "notes": "Feed equipment malfunction",
+    "createdAt": "2023-06-10T09:45:00.000Z"
+  },
+  {
+    "id": "death-2023-4",
+    "animalId": "CHK-104",
+    "batchId": "BATCH-2023-2",
+    "shedId": "shed-2",
+    "shedName": "Layer House 1",
+    "deathDate": "2023-08-05T16:20:00.000Z",
+    "cause": "Disease",
+    "notes": "Avian influenza",
+    "createdAt": "2023-08-05T16:20:00.000Z"
+  },
+  {
+    "id": "death-2023-5",
+    "animalId": "CHK-105",
+    "batchId": "BATCH-2023-3",
+    "shedId": "shed-1",
+    "shedName": "Broiler House 1",
+    "deathDate": "2023-11-12T11:30:00.000Z",
+    "cause": "Natural",
+    "notes": "Old age",
+    "createdAt": "2023-11-12T11:30:00.000Z"
+  },
+  {
+    "id": "death-2024-1",
+    "animalId": "CHK-201",
+    "batchId": "BATCH-2024-1",
+    "shedId": "shed-2",
+    "shedName": "Layer House 1",
+    "deathDate": "2024-01-15T08:00:00.000Z",
+    "cause": "Disease",
+    "notes": "Coccidiosis",
+    "createdAt": "2024-01-15T08:00:00.000Z"
+  },
+  {
+    "id": "death-2024-2",
+    "animalId": "CHK-202",
+    "batchId": "BATCH-2024-1",
+    "shedId": "shed-1",
+    "shedName": "Broiler House 1",
+    "deathDate": "2024-02-28T13:45:00.000Z",
+    "cause": "Accident",
+    "notes": "Heat stress",
+    "createdAt": "2024-02-28T13:45:00.000Z"
+  },
+  {
+    "id": "death-2024-3",
+    "animalId": "CHK-203",
+    "batchId": "BATCH-2024-2",
+    "shedId": "shed-2",
+    "shedName": "Layer House 1",
+    "deathDate": "2024-05-10T10:15:00.000Z",
+    "cause": "Predator",
+    "notes": "Wild dog attack",
+    "createdAt": "2024-05-10T10:15:00.000Z"
+  },
+  {
+    "id": "death-2024-4",
+    "animalId": "CHK-204",
+    "batchId": "BATCH-2024-2",
+    "shedId": "shed-1",
+    "shedName": "Broiler House 1",
+    "deathDate": "2024-07-20T15:30:00.000Z",
+    "cause": "Disease",
+    "notes": "Marek disease",
+    "createdAt": "2024-07-20T15:30:00.000Z"
+  },
+  {
+    "id": "death-2024-5",
+    "animalId": "CHK-205",
+    "batchId": "BATCH-2024-3",
+    "shedId": "shed-2",
+    "shedName": "Layer House 1",
+    "deathDate": "2024-09-05T12:00:00.000Z",
+    "cause": "Natural",
+    "notes": "Egg binding complications",
+    "createdAt": "2024-09-05T12:00:00.000Z"
+  },
+  {
+    "id": "death-2024-6",
+    "animalId": "CHK-206",
+    "batchId": "BATCH-2024-3",
+    "shedId": "shed-1",
+    "shedName": "Broiler House 1",
+    "deathDate": "2024-12-01T09:20:00.000Z",
+    "cause": "Accident",
+    "notes": "Water system failure",
+    "createdAt": "2024-12-01T09:20:00.000Z"
+  }
+]

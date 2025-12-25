@@ -1,0 +1,41 @@
+[
+  {
+    "id": "usage-1",
+    "date": "2024-01-15",
+    "shedId": "shed-1",
+    "shedName": "Shed A",
+    "feedId": "food-1",
+    "feedName": "Broiler Starter Feed",
+    "feedType": "Starter",
+    "quantityUsed": 50,
+    "unit": "kg",
+    "notes": "Morning feeding for broiler chicks",
+    "createdAt": "2025-09-29T00:42:47.422Z"
+  },
+  {
+    "id": "usage-2",
+    "date": "2024-01-15",
+    "shedId": "shed-2",
+    "shedName": "Shed B",
+    "feedId": "food-2",
+    "feedName": "Layer Feed Premium",
+    "feedType": "Layer",
+    "quantityUsed": 2,
+    "unit": "bags",
+    "notes": "Evening feeding for laying hens",
+    "createdAt": "2025-09-29T00:42:47.422Z"
+  },
+  {
+    "id": "usage-3",
+    "date": "2024-01-14",
+    "shedId": "shed-1",
+    "shedName": "Shed A",
+    "feedId": "food-3",
+    "feedName": "Grower Feed Complete",
+    "feedType": "Grower",
+    "quantityUsed": 100,
+    "unit": "kg",
+    "notes": "Daily feeding for growing birds",
+    "createdAt": "2025-09-29T00:42:47.422Z"
+  }
+]

@@ -1,0 +1,55 @@
+[
+  {
+    "id": "vaccine-1",
+    "name": "Newcastle Disease Vaccine",
+    "type": "Live",
+    "quantity": 50,
+    "expiryDate": "2024-12-31",
+    "supplier": "VetPharm Ltd",
+    "batchNumber": "ND-2024-001",
+    "notes": "For broiler chickens",
+    "createdAt": "2025-09-28T23:43:05.061Z"
+  },
+  {
+    "id": "vaccine-2",
+    "name": "Infectious Bronchitis Vaccine",
+    "type": "Inactivated",
+    "quantity": 5,
+    "expiryDate": "2024-06-15",
+    "supplier": "AgriVet Solutions",
+    "batchNumber": "IB-2024-002",
+    "notes": "Low stock - reorder needed",
+    "createdAt": "2025-09-28T23:43:05.061Z"
+  },
+  {
+    "id": "vaccine-3",
+    "name": "Avian Influenza Vaccine",
+    "type": "Recombinant",
+    "quantity": 25,
+    "expiryDate": "2025-03-20",
+    "supplier": "Poultry Health Co",
+    "batchNumber": "AI-2024-003",
+    "createdAt": "2025-09-28T23:43:05.061Z"
+  },
+  {
+    "id": "vaccine-4",
+    "name": "Marek's Disease Vaccine",
+    "type": "Live",
+    "quantity": 100,
+    "expiryDate": "2024-08-10",
+    "supplier": "VetPharm Ltd",
+    "batchNumber": "MD-2024-004",
+    "notes": "For day-old chicks",
+    "createdAt": "2025-09-28T23:43:05.061Z"
+  },
+  {
+    "id": "vaccine-5",
+    "name": "Fowl Pox Vaccine",
+    "type": "Live",
+    "quantity": 15,
+    "expiryDate": "2024-11-30",
+    "supplier": "AgriVet Solutions",
+    "batchNumber": "FP-2024-005",
+    "createdAt": "2025-09-28T23:43:05.061Z"
+  }
+]
